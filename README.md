@@ -112,17 +112,8 @@ Page 3 – Flight Delay & Operational Insights
 - Hour-wise Delay Analysis
 - Monthly Delay Cause Analysis
 
-📸 7. Dashboard Screenshots
 
-Airline Performance Analysis
-
-"Airline Performance Analysis" (Dashboard_Screenshots/Airline_Analysis.png)
-
-Flight Delay & Operational Insights
-
-"Flight Delay Operational Insights" (Dashboard_Screenshots/Final_Analysis.png)
-
-📈 8. Key Business Analysis
+📈 7. Key Business Analysis
 
 The project explores:
 
@@ -133,7 +124,7 @@ The project explores:
 - Hourly departure delay patterns.
 - Weather, security, airline, and air-system delay categories.
 
-💡 9. Business Value
+💡 8. Business Value
 
 The analysis can help airline stakeholders:
 
@@ -143,7 +134,7 @@ The analysis can help airline stakeholders:
 - Monitor busy routes.
 - Support data-driven operational decisions.
 
-👨‍💻 11. Author
+👨‍💻 9. Author
 
 Abhishek Dike
 Aspiring Data Analyst
